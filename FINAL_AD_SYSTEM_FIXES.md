@@ -178,7 +178,7 @@ Response: 200
 
 ## DEPLOYMENT CHECKLIST
 
-When deployed to Vercel with Supabase:
+When deployed to Netlify with Supabase:
 
 - ✅ All ads fetch from database
 - ✅ Bad image URLs sanitized to local fallbacks

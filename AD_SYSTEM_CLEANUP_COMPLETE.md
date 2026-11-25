@@ -119,7 +119,7 @@ All slots always have content - never blank.
 
 ### Ready for Deployment
 
-When deployed to Vercel with Supabase integration:
+When deployed to Netlify with Supabase integration:
 
 1. **Database connects** → ad_slots table automatically available
 2. **Root layout runs** → resolveAllAds() fetches + normalizes all ads

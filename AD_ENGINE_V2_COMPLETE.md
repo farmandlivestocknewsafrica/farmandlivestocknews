@@ -232,7 +232,7 @@ pnpm build
 ```
 
 ### Deployment
-- Deploy normally to Vercel
+- Deploy normally to Netlify
 - Ensure `POSTGRES_URL` and Supabase env vars are set
 - RLS policies configured to allow public read
 

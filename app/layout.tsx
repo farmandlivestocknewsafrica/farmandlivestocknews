@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import { Lora, Inter } from 'next/font/google'
-import { Analytics } from '@vercel/analytics/next'
 import { Toaster } from '@/components/ui/sonner'
 import { AuthProvider } from '@/app/providers/AuthProvider'
 import { CookieBanner } from '@/components/cookie-banner'
@@ -47,7 +46,6 @@ return (
 {children}
 </AuthProvider>
 <Toaster position="top-right" richColors />
-{process.env.NODE_ENV === 'production' && <Analytics />}
 <CookieBanner />
 </body>
 </html>

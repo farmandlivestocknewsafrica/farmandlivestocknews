@@ -1,5 +1,5 @@
 {
-  "name": "my-project",
+  "name": "farmandlivestocknews",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -39,10 +39,7 @@
     "@radix-ui/react-tooltip": "1.2.8",
     "@supabase/ssr": "^0.10.3",
     "@supabase/supabase-js": "^2.106.2",
-    "@vercel/analytics": "1.6.1",
     "autoprefixer": "^10.4.20",
-    "bcrypt": "^6.0.0",
-    "bcryptjs": "^3.0.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "1.1.1",
@@ -66,8 +63,6 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.2.0",
-    "@types/bcrypt": "^6.0.0",
-    "@types/bcryptjs": "^3.0.0",
     "@types/node": "^22",
     "@types/react": "^19",
     "@types/react-dom": "^19",

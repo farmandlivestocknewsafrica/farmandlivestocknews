@@ -4,21 +4,16 @@ __v0_devtools.tsx
 __v0_jsx-dev-runtime.ts
 .snowflake/
 .v0-trash/
-.vercel/
 
 # Environment variables & secrets — never commit
 .env
 .env*.local
-.dev.vars
-.dev.vars.*
 
 # Common ignores
 node_modules/
 .next/
-.open-next/
-.wrangler/
 .DS_Store
-.vercel
+*.tsbuildinfo
 
 # IDE
 .idea/

@@ -249,7 +249,7 @@ Every slot renders one of:
 
 ✅ **Build successful** - No errors, no warnings
 
-System ready for deployment to Vercel with Supabase integration.
+System ready for deployment to Netlify with Supabase integration.
 
 ---
 
