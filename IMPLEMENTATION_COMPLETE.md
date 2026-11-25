@@ -129,10 +129,10 @@ The infrastructure for ads still exists in the database and API, just not render
 ## Development Server
 
 Currently running on port 3000:
-- Homepage: http://localhost:3000
-- Magazines: http://localhost:3000/magazines
-- Media Kits: http://localhost:3000/media-kits
-- Admin: http://localhost:3000/admin/login (staff access)
+- Homepage: localhost:3000
+- Magazines: localhost:3000/magazines
+- Media Kits: localhost:3000/media-kits
+- Admin: localhost:3000/admin/login (staff access)
 
 ---
 

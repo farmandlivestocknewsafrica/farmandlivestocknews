@@ -73,7 +73,7 @@ When ready to rebuild the ad system:
 
 ## Development Server
 
-Currently running at http://localhost:3000
+Currently running at localhost:3000
 
 Verify:
 - No gray boxes

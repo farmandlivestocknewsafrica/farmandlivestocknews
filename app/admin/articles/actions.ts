@@ -1,12 +1,17 @@
 'use server'
 
 import { revalidatePath } from 'next/cache'
-import { redirect } from 'next/navigation'
+import { headers } from 'next/headers'
 
 export async function deleteArticle(articleId: string) {
   try {
+    const h = await headers()
+    const host = h.get('x-forwarded-host') ?? h.get('host') ?? 'localhost'
+    const proto = h.get('x-forwarded-proto') ?? 'https'
+    const baseUrl = process.env.NEXTAUTH_URL || `${proto}://${host}`
+
     const response = await fetch(
-      `${process.env.NEXTAUTH_URL || 'http://localhost:3000'}/api/admin/articles/${articleId}`,
+      `${baseUrl}/api/admin/articles/${articleId}`,
       {
         method: 'DELETE',
         headers: {

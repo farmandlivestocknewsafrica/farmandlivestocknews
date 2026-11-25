@@ -92,7 +92,7 @@ export default async function MyComponent() {
 
 ```bash
 # Get ads for a position
-curl http://localhost:3000/api/ads/top
+curl localhost:3000/api/ads/top
 
 # Response
 {

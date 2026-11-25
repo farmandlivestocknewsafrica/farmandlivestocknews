@@ -158,7 +158,7 @@ Keep as-is. Extra columns (priority, weight, status, dates, etc.) are preserved 
 
 **Request:**
 ```bash
-curl http://localhost:3000/api/ads/top
+curl localhost:3000/api/ads/top
 ```
 
 **Response (success):**
@@ -219,8 +219,8 @@ All can be added later as separate concerns without affecting the core ad servin
 ### Local Development
 ```bash
 pnpm dev
-# Server runs at http://localhost:3000
-# API at http://localhost:3000/api/ads/[position]
+# Server runs at localhost:3000
+# API at localhost:3000/api/ads/[position]
 ```
 
 ### Production Build
@@ -249,7 +249,7 @@ SELECT * FROM ad_slots WHERE is_active = true LIMIT 1;
 
 **2. Test API endpoint**
 ```bash
-curl http://localhost:3000/api/ads/top
+curl localhost:3000/api/ads/top
 ```
 
 **3. Test component**
@@ -259,7 +259,7 @@ export default () => <AdSlot position="top" />
 ```
 
 **4. Browser test**
-- Open http://localhost:3000
+- Open localhost:3000
 - Check browser console for fetch errors
 - View network tab for `/api/ads/*` calls
 
